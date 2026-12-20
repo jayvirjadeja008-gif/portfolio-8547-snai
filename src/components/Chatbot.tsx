@@ -34,7 +34,7 @@ function getBotReply(query: string): Omit<ChatMessage, 'sender'> {
   }
   if (q.includes('study') || q.includes('college') || q.includes('education') || q.includes('jee')) {
     return {
-      text: 'B.Tech CSE (AI & ML) at Newton School of Technology, Bengaluru (2026 to 2030), Innovation Bootcamp Graduate (Oct 2026), and JEE Mains 2026: 94.85 Percentile (AIR 80,708).',
+      text: 'B.Tech CSE (AI & ML) at Newton School of Technology, Bengaluru (2026 to 2030), Innovation Bootcamp Graduate (Oct 2026), JEE Mains 2026: 94.85 Percentile (AIR 80,708), and JEE Advanced 2026: 131 / 360.',
       link: { label: 'View Education →', href: '#about' },
     };
   }

@@ -93,7 +93,7 @@ export const content = {
   },
 
   heroStats: [
-    { value: '94.85%ile', label: 'JEE Mains 2026 · AIR 80,708' },
+    { value: '94.85%ile', label: 'JEE Mains · JEE Adv 131/360' },
     { value: 'ICPC', label: 'Team LEVIATHAN · Amritapuri Round' },
     { value: '08 BUILDS', label: 'Hackathon & Systems Prototypes' },
   ] as StatItem[],
@@ -103,18 +103,18 @@ export const content = {
     'ICPC TEAM LEVIATHAN',
     'WORLDQUANT BRAIN · INDIA CHALLENGE',
     'TECH4BHARAT GRAND FINALE',
-    'JEE MAINS 2026 · 94.85%ILE',
+    'JEE MAINS 94.85%ILE · JEE ADV 131/360',
     'GO FOR GOLD WINTER CAMP',
   ],
 
   about: {
     sentence:
       'I study *Computer Science* & *AI* in Bengaluru, engineer *Fast Expression* alphas on WorldQuant BRAIN, and ship *hackathon* prototypes under pressure.',
-    bio: 'I am an undergraduate B.Tech student in Computer Science & Engineering (AI & ML) at Newton School of Technology, Bengaluru (2026 to 2030), having qualified JEE Mains 2026 with a 94.85 Percentile (All India Rank 80,708) and completed the NST Innovation Bootcamp in October 2026. My technical foundation spans Python, Data Structures & Algorithms, Linux Command-Line Administration, Git & GitHub Workflows, HTML5, CSS3, and Artificial Intelligence & Machine Learning lab coursework. Outside the classroom, I engineer and backtest Fast Expression trading alphas on WorldQuant BRAIN across TOP500, TOP1000, and TOP3000 stock universes for the India Country Challenge, compete with Team LEVIATHAN in the ICPC Amritapuri Preliminary Online Round, serve on the Organizing Committee for the Go For Gold ICPC Winter Camp, and build rapid prototypes across national hackathons.',
+    bio: 'I am an undergraduate B.Tech student in Computer Science & Engineering (AI & ML) at Newton School of Technology, Bengaluru (2026 to 2030), having qualified JEE Mains 2026 with a 94.85 Percentile (All India Rank 80,708), scored 131 out of 360 in JEE Advanced 2026, and completed the NST Innovation Bootcamp in October 2026. My technical foundation spans Python, Data Structures & Algorithms, Linux Command-Line Administration, Git & GitHub Workflows, HTML5, CSS3, and Artificial Intelligence & Machine Learning lab coursework. Outside the classroom, I engineer and backtest Fast Expression trading alphas on WorldQuant BRAIN across TOP500, TOP1000, and TOP3000 stock universes for the India Country Challenge, compete with Team LEVIATHAN in the ICPC Amritapuri Preliminary Online Round, serve on the Organizing Committee for the Go For Gold ICPC Winter Camp, and build rapid prototypes across national hackathons.',
     infoGrid: [
       { label: 'BASED IN', value: 'Bengaluru, India' },
       { label: 'STUDYING', value: 'B.Tech CSE (AI & ML) · NST' },
-      { label: 'JEE MAINS 2026', value: '94.85%ile (AIR 80,708)' },
+      { label: 'JEE 2026', value: '94.85%ile · Adv 131/360' },
       { label: 'QUANT', value: 'WorldQuant BRAIN · India' },
     ],
   },
@@ -126,7 +126,7 @@ export const content = {
       numericTarget: 94.85,
       decimals: 2,
       suffix: '%',
-      description: 'JEE Mains 2026 Percentile (AIR 80,708)',
+      description: 'JEE Mains 2026 Percentile (AIR 80,708) · JEE Advanced 131/360',
     },
     {
       index: '02',
@@ -436,10 +436,10 @@ export const content = {
       score: 'Intensive Product Engineering & Rapid Prototyping',
     },
     {
-      degree: 'JEE Mains 2026',
+      degree: 'JEE Mains & JEE Advanced 2026',
       years: '2026',
-      place: 'National Testing Agency',
-      score: '94.85 Percentile · All India Rank 80,708',
+      place: 'National Testing Agency / IIT',
+      score: 'Mains: 94.85 Percentile (AIR 80,708) · Advanced: 131 / 360',
     },
   ],
 
@@ -517,9 +517,9 @@ export const content = {
       index: '01',
       category: 'EDUCATION',
       years: '2026',
-      title: 'JEE Mains 2026',
-      place: 'All India Rank 80,708',
-      detail: 'Achieved 94.85 Percentile nationwide across engineering entrance fundamentals.',
+      title: 'JEE Mains & Advanced 2026',
+      place: 'AIR 80,708 · 131 / 360',
+      detail: 'Achieved 94.85 Percentile in JEE Mains and scored 131 out of 360 in JEE Advanced.',
     },
     {
       index: '02',
@@ -564,7 +564,7 @@ export const content = {
   ] as JourneyItem[],
 
   certifications: [
-    'JEE Mains 2026: 94.85 Percentile (AIR 80,708)',
+    'JEE Mains 2026: 94.85 Percentile (AIR 80,708) · JEE Advanced: 131 / 360',
     'Innovation Bootcamp Graduate (NST, Oct 2026)',
     'ICPC Amritapuri Preliminary Online Round (Team LEVIATHAN)',
     'Go For Gold ICPC Winter Camp Organizing Committee',
